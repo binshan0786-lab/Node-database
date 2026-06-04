@@ -4,20 +4,25 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import NavBar from './Pages/NavBar';
 import Login from './Components/Login';
 import GetUsers from './Components/getUsers';
+import UserDetails from './Components/UserDetails';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import UpdateUsers from './Components/UpdateUsers';
 
 
 
 const App = () => {
    return (
     <>
-    {/* <NavBar /> */}
-    {/* <FormPage /> */}
-    {/* <Login/> */}
-   <GetUsers/>
+   <BrowserRouter>
+   <Routes>
+      <Route path= "/login" element= {<Login/>}/>
+      <Route path= "/" element= {<GetUsers/>}/>
+      <Route path= "/getByid/:id" element= {<UserDetails/>}/>
+      <Route path="/updateUser/:id" element= {<UpdateUsers/>}/>
+   </Routes>
+   </BrowserRouter>
 
 
-
-    
     </>
    )
 }

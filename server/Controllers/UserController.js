@@ -62,11 +62,15 @@ const deleteUser = async (req, res) => {
 
 }
 
-const updateUser = async () => {
+const updateUser = async (req, res) => {
 
-  const updatedID = await Usermodel.findByIdAndUpdate(req.params.id)
+  const { Name, Email, Password } = req.body;
+  const updatedID = await Usermodel.findByIdAndUpdate(req.params.id, { Name, Email, Password }, { new: true })
   res.json({ data: updatedID, massege: "successfully updated..." })
 }
+
+console.log("updated:", updateUser);
+
 
 
 

@@ -4,7 +4,7 @@ const UserSchema = mongoose.Schema({
     Name: { type: String },
     Email: { type: String },
     Password: { type: String },
-    ProfilePhoto : { type: String,default:" "},
+    ProfilePhoto: { type: String, default: " " },
 
 
 });

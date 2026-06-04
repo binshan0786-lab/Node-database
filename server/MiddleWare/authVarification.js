@@ -4,9 +4,9 @@ const SecretKey = "Binshan"
 
 
 const varification = (req, res, next) => {
- console.log("req.headers :", req.headers);
+    console.log("req.headers :", req.headers);
     const authHeader = req.headers.authorization;
-console.log("authHeader :", authHeader);
+    console.log("authHeader :", authHeader);
     // console.log("header:", authHeader);
 
     if (!authHeader) {
@@ -16,7 +16,7 @@ console.log("authHeader :", authHeader);
 
     const Token = authHeader.split(" ")[1];
 
-    console.log("massege:",Token);
+    console.log("massege:", Token);
 
 
     try {
